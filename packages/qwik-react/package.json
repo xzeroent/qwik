@@ -48,18 +48,18 @@
     "directory": "packages/qwik-react"
   },
   "scripts": {
-    "build": "npm run build.lib",
+    "build": "node init && npm run build.lib",
     "build.client": "vite build",
     "build.lib": "vite build --mode lib",
     "build.ssr": "vite build --ssr src/entry.ssr.tsx",
-    "dev": "vite",
+    "dev": "node init && vite",
     "dev.debug": "node --inspect-brk ../../node_modules/vite/bin/vite.js --mode ssr --force",
     "dev.ssr": "vite --mode ssr",
     "fmt": "prettier --write .",
     "fmt.check": "prettier --check .",
     "lint": "eslint \"src/**/*.ts*\"",
     "release": "pnpm run -w build.local && pnpm publish",
-    "start": "npm run dev",
+    "start": "node init && npm run dev",
     "typecheck": "tsc --noEmit"
   },
   "type": "module",
