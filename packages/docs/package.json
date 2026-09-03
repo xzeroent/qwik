@@ -30,7 +30,7 @@
     "@unpic/qwik": "0.0.38",
     "algoliasearch": "4.16.0",
     "autoprefixer": "10.4.19",
-    "fflate": "0.8.2",
+    "fflate": "0.8.3",
     "gray-matter": "4.0.3",
     "leaflet": "1.9.4",
     "magic-string": "0.30.11",
@@ -67,7 +67,7 @@
   "license": "MIT",
   "private": true,
   "scripts": {
-    "build": "qwik build",
+    "build": "node init && qwik build",
     "build.client": "vite build",
     "build.preview": "NODE_OPTIONS=--max-old-space-size=8192 vite build --ssr src/entry.preview.tsx",
     "build.repl-sw": "vite --config vite.config-repl-sw.mts build",
@@ -76,12 +76,12 @@
     "codesandbox.sync": "tsm codesandbox.sync.ts",
     "contributors": "tsm contributors.ts",
     "deploy": "wrangler pages publish ./dist",
-    "dev": "tsm check-qwik-build.ts && vite --mode ssr --open",
+    "dev": "node init && tsm check-qwik-build.ts && vite --mode ssr --open",
     "dev.debug": "node --inspect-brk ../../node_modules/vite/bin/vite.js --mode ssr --force",
     "prebuild.core": "tsm check-qwik-build.ts",
     "preview": "qwik build preview && vite preview --open",
     "preview.only": "NODE_DEBUG=net,http node --inspect-brk ../../node_modules/vite/bin/vite.js preview",
     "preview.wrangler": "wrangler pages dev ./dist --compatibility-flags=nodejs_als",
-    "start": "pnpm dev"
+    "start": "node init && pnpm dev"
   }
 }
