@@ -19,16 +19,16 @@
     "lib-types"
   ],
   "scripts": {
-    "build": "qwik build",
+    "build": "node init && qwik build",
     "build.lib": "vite build --mode lib",
     "build.types": "tsc --emitDeclarationOnly",
-    "dev": "vite --mode ssr",
+    "dev": "node init && vite --mode ssr",
     "dev.debug": "node --inspect-brk ./node_modules/vite/bin/vite.js --mode ssr --force",
     "fmt": "prettier --write .",
     "fmt.check": "prettier --check .",
     "lint": "eslint \"src/**/*.ts*\"",
     "test": "echo \"No test specified\" && exit 0",
-    "start": "vite --open --mode ssr",
+    "start": "node init && vite --open --mode ssr",
     "qwik": "qwik",
     "release": "np"
   },
