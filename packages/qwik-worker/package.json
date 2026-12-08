@@ -33,7 +33,7 @@
     "directory": "packages/qwik-worker"
   },
   "scripts": {
-    "build": "vite build --mode lib"
+    "build": "node init && vite build --mode lib"
   },
   "type": "module",
   "types": "./lib/types/index.d.ts"
